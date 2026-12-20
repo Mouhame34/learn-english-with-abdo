@@ -1,0 +1,19 @@
+name: learn_english_with_abdo
+description: Learn English with Abdo - by Yahiaoui Mohamed Abdelrahman
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  
